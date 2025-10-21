@@ -1,0 +1,71 @@
+   /* ===== Estilo global ===== */
+body {
+    background: linear-gradient(135deg, #142f61, #597fc7);
+    min-height: 100vh;
+    font-family: "Poppins", sans-serif;
+    color: #f2f4f8;
+}
+
+/* ===== Card principal ===== */
+.card-soft {
+    background: linear-gradient(145deg, #1a354e, #8fb1cc);
+    border: none;
+    border-radius: 1rem;
+    box-shadow:
+        0 10px 25px rgba(0, 0, 0, 0.15),
+        0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-soft:hover {
+    transform: translateY(-6px);
+    box-shadow:
+        0 15px 35px rgba(0, 0, 0, 0.2),
+        0 6px 12px rgba(0, 0, 0, 0.12);
+}
+
+/* ===== Cabeçalho do card ===== */
+.card-soft h1 {
+    color: #fff;
+    font-weight: 600;
+}
+
+.text.secondary {
+    color: #c9d3df !important;
+    letter-spacing: 1px;
+}
+
+/* ===== Caixa onde aparece a senha ===== */
+.senha-box {
+    background: #f8f9fa !important;
+    border: 2px dashed #b0bec5;
+    text-align: center;
+    font-family: "Fira Code", monospace;
+    font-size: 1.1rem;
+    color: #2d3e5e;
+    padding: 1rem;
+    transition: all 0.3s ease;
+}
+
+.senha-box:hover {
+    background: #e9eff5 !important;
+    border-color: #90a4ae;
+}
+
+/* ===== Senha gerada ===== */
+#senha {
+    font-weight: 600;
+    word-break: break-all;
+}
+
+/* ===== Ajustes responsivos ===== */
+@media (max-width: 576px) {
+    .card-soft {
+        border-radius: 0.8rem;
+        padding: 1.5rem;
+    }
+
+    .senha-box {
+        font-size: 1rem;
+    }
+}
